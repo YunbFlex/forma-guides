@@ -1,0 +1,319 @@
+{
+  "schemaVersion": 1,
+  "editionNumber": 1,
+  "label": "Edition 1 · Current issue",
+  "publishedAt": "2026-11-30T16:00:00Z",
+  "pocketCards": [
+    {
+      "id": "pc-90s",
+      "pillar": "mentalHealth",
+      "readMinutes": 1,
+      "title": "The 90-second wave",
+      "teaser": "Why an adrenaline surge peaks faster than the story we build around it.",
+      "core": "The physiological surge of an acute emotional reaction lasts roughly 90 seconds in the bloodstream. What keeps it alive past minute two is mental replay.",
+      "steps": [
+        "Notice the physical signal first (tight jaw, warm chest, shallow breath) without naming a culprit.",
+        "Exhale slightly longer than you inhale for 4 slow cycles to cue down-regulation.",
+        "Postpone decisions or replies until the physical wave drops."
+      ],
+      "remember": "Feel the chemistry for 90 seconds before believing the commentary.",
+      "source": "Affect regulation & physiological arousal research (Jill Bolte Taylor)"
+    },
+    {
+      "id": "pc-bids",
+      "pillar": "relationships",
+      "readMinutes": 1,
+      "title": "Spotting small bids",
+      "teaser": "Connection is built less in big talks than in 5-second turns toward each other.",
+      "core": "A “bid for connection” is any small gesture asking for attention—pointing out a sunset, sighing after a call, sharing a link. Consistently turning toward bids predicts long-term closeness.",
+      "steps": [
+        "Catch mundane remarks—they are often quiet requests for presence.",
+        "A 3-second acknowledgement (“Show me” or “Rough call?”) counts as turning toward.",
+        "If you truly cannot engage right then, name when you will (“Give me five minutes to finish this, then I want to hear”)."
+      ],
+      "remember": "Most relationships erode from missed small moments, not dramatic betrayals.",
+      "source": "John & Julie Gottman, The Gottman Institute longitudinal couples research"
+    },
+    {
+      "id": "pc-friction",
+      "pillar": "personalGrowth",
+      "readMinutes": 1,
+      "title": "Lower the threshold",
+      "teaser": "Motivation fluctuates; starting friction is something you can design.",
+      "core": "When you keep avoiding a meaningful habit, the obstacle is rarely laziness—it is the invisible activation cost of the first two minutes.",
+      "steps": [
+        "Shrink the opening move until it feels almost trivial (open the notebook, set shoes by the door).",
+        "Decide the exact cue and place the evening before so tired willpower is not spent choosing.",
+        "Count showing up for two minutes as a complete repetition."
+      ],
+      "remember": "Design the first two minutes, not an ideal version of yourself.",
+      "source": "Implementation intentions & behavioral design (Peter Gollwitzer; BJ Fogg)"
+    },
+    {
+      "id": "pc-sabbath",
+      "pillar": "spiritualGrowth",
+      "readMinutes": 1,
+      "title": "Rest as trust",
+      "faithTitle": "Sabbath as unhurried trust",
+      "teaser": "Stopping work before everything is finished teaches your nervous system you are not a machine.",
+      "faithTeaser": "In Scripture, rest is not a reward for finishing—it is a practice of trusting God with what stays unfinished.",
+      "core": "Most people treat rest as something earned only after emptying the list. Intentional rest reverses the order: you stop at a chosen boundary so your worth stops hinging on output.",
+      "faithCore": "Biblical Sabbath begins at sundown—while work is still undone. Practicing a deliberate pause trains the heart to remember that the world holds together without our constant striving.",
+      "steps": [
+        "Choose one recurring boundary (even two hours) where productivity is off the table.",
+        "Leave one harmless task visibly unfinished on purpose.",
+        "Spend the window on something genuinely restorative rather than numbing."
+      ],
+      "remember": "You are allowed to stop while things are still unfinished.",
+      "lockedVerse": {
+        "text": "In vain you rise early and stay up late, toiling for bread to eat—for He gives sleep to His beloved.",
+        "attribution": "Psalm 127:2 · BSB",
+        "isScripture": true,
+        "kjv": "It is vain for you to rise up early, to sit up late, to eat the bread of sorrows: for so he giveth his beloved sleep."
+      },
+      "source": "Abraham Joshua Heschel, The Sabbath; contemplative rhythm traditions"
+    }
+  ],
+  "articles": [
+    {
+      "id": "art-window-of-tolerance",
+      "pillar": "mentalHealth",
+      "motif": "horizon",
+      "readMinutes": 3,
+      "isFeatured": true,
+      "brief": {
+        "teachingGoal": "Explain Dan Siegel's Window of Tolerance so the reader can identify wired hyper-arousal versus foggy hypo-arousal and choose a matching physical reset.",
+        "keyFacts": [
+          "The nervous system has an optimal arousal band called the window of tolerance where emotion and clear thinking coexist.",
+          "Above the window (hyper-arousal): racing thoughts, tight chest, irritability, fight-or-flight urgency.",
+          "Below the window (hypo-arousal): numbness, brain fog, heavy fatigue, shutdown, or mindless scrolling.",
+          "One-size-fits-all relaxation fails: wired states respond to down-regulation (longer exhales, cooler air, fewer inputs), while shutdown responds to gentle activation (standing up, daylight, slow movement).",
+          "Naming the state neutrally without self-criticism reduces perceived threat and widens baseline capacity over time."
+        ]
+      },
+      "canonical": {
+        "title": "Knowing your window of tolerance",
+        "deck": "A plain-English map for why stress swings between wired anxiety and numb shutdown.",
+        "coreConcept": "Your nervous system has an optimal band—called the window of tolerance—where you can feel strong emotions and still think clearly. Outside that band, your brain shifts into protection mode: either hyper-arousal (racing thoughts, irritability, panic) or hypo-arousal (fog, exhaustion, numbness).",
+        "paragraphs": [
+          "When you cross out of your window, self-criticism (“why can’t I just calm down?”) makes the threat signal louder. Your body is not malfunctioning; it is running an old survival program that prioritizes speed over nuance.",
+          "The practical shift is noticing which edge you are near. Feeling wired needs down-regulation (longer exhales, cooler temperature, reducing input). Feeling shut down needs gentle up-regulation (standing up, natural light, slow movement, a brief conversation)."
+        ],
+        "mechanism": [
+          { "stage": "Above window", "label": "Wired · Racing · Defensive", "hint": "Down-regulate" },
+          { "stage": "Inside window", "label": "Present · Flexible · Clear", "hint": "Steady band" },
+          { "stage": "Below window", "label": "Foggy · Flat · Withdrawn", "hint": "Gently activate" }
+        ],
+        "stepsTitle": "How to widen your window over time",
+        "steps": [
+          "Name the state neutrally (“I’m above my window right now”) instead of judging your character.",
+          "Match the reset to the direction: slow exhale for wired; light movement or sensory grounding for numb.",
+          "Protect recovery margins on ordinary days—sleep, daylight, and unhurried transitions expand baseline capacity."
+        ],
+        "remember": "Match the reset to your state: soothe when wired, gently move when numb."
+      },
+      "essentials": {
+        "summary": "Stress pushes your nervous system either above your optimal band (wired/anxious) or below it (foggy/numb). Effective regulation matches the tool to the direction.",
+        "bullets": [
+          "Above window (wired): reduce inputs, lengthen exhales, slow your pace.",
+          "Below window (shut down): add gentle stimulation—stand up, step into daylight, stretch.",
+          "Naming the state neutrally quiets threat circuitry faster than self-criticism."
+        ],
+        "remember": "Soothe when wired; gently activate when numb."
+      },
+      "example": {
+        "scenario": "At 3:15 PM after two tense meetings, you notice yourself rereading the same email four times while feeling weirdly blank and pulled toward mindless scrolling.",
+        "breakdown": "That heavy blankness is the lower edge (hypo-arousal), not laziness. Closing your eyes in silence may deepen the slump. Standing up, splashing cool water on your face, and walking to a window for two minutes gently brings your nervous system back into the steady lane."
+      },
+      "lockedVerbatim": {
+        "source": "Dan Siegel, Mindsight & interpersonal neurobiology (Window of Tolerance model)",
+        "clinicalNote": "Educational framework only—not clinical advice or diagnosis. If feeling stuck outside your window persists, a licensed therapist can help build a tailored plan."
+      }
+    },
+    {
+      "id": "art-gentle-startup",
+      "pillar": "relationships",
+      "motif": "arcs",
+      "readMinutes": 3,
+      "isFeatured": false,
+      "brief": {
+        "teachingGoal": "Teach Gottman's Gentle Startup so the reader can open difficult conversations with specific observations and clear needs instead of character criticism.",
+        "keyFacts": [
+          "Gottman's couples research found that the first three minutes of a conflict predict its outcome over 90% of the time.",
+          "A harsh startup uses global character labels ('you always', 'you never', 'you don't care'), triggering instant defensiveness.",
+          "A gentle startup preserves firm boundaries while separating the specific event from the person's character.",
+          "The 3-part formula: (1) concrete observation of one moment, (2) personal impact using 'I', (3) one positive, specific request for what you want next."
+        ]
+      },
+      "canonical": {
+        "title": "How to start a hard conversation without triggering defense",
+        "deck": "Why the first three minutes decide most disagreements—and the simple formula that changes the room.",
+        "coreConcept": "Research shows that how a conflict opens predicts its outcome over 90% of the time. A “harsh startup” (blame, labels, “you always”) pushes the other person’s brain into self-defense before they even hear your actual need.",
+        "paragraphs": [
+          "A gentle startup does not mean hiding what matters or softening your boundaries. It means describing a specific moment, naming your own feeling, and stating one concrete request—without attacking the other person’s character.",
+          "When someone hears a clear request instead of a verdict on who they are, their nervous system stays open enough to collaborate."
+        ],
+        "contrasts": [
+          {
+            "insteadOf": "“You never listen to me when I’m stressed—you just check out.”",
+            "trySaying": "“When I brought up the budget tonight and saw your phone out, I felt alone. Could we take ten minutes without screens?”"
+          },
+          {
+            "insteadOf": "“Why are you always making plans without asking?”",
+            "trySaying": "“I get overwhelmed when weekends fill up fast. Can we check in with each other before saying yes?”"
+          }
+        ],
+        "stepsTitle": "The 3-part gentle startup",
+        "steps": [
+          "Observation: stick to one concrete moment (“When X happened tonight…”).",
+          "Impact: own your feeling with “I” instead of diagnosing their motive.",
+          "Positive need: ask for what you want to happen next, not only what to stop."
+        ],
+        "remember": "Complain about a specific moment; never indict a person’s character."
+      },
+      "essentials": {
+        "summary": "How a hard talk opens sets the emotional climate for the entire conversation. Replacing global blame with a specific observation, feeling, and request prevents instant defensiveness.",
+        "bullets": [
+          "Drop “always” and “never”—anchor to one recent moment.",
+          "State a positive need (what you want) instead of only what frustrates you.",
+          "If voices rise, call a timed 20-minute break and agree when to return."
+        ],
+        "remember": "Specific moment + your feeling + one clear ask."
+      },
+      "example": {
+        "scenario": "Your partner forgets to pass along a schedule change and your evening unravels.",
+        "breakdown": "Opening with “You’re so inconsiderate” launches a 40-minute courtroom debate about character. Opening with “When the pickup time changed and I didn’t know, I felt frantic—can we put schedule updates in a shared text right away?” keeps both of you on the same side of the problem."
+      },
+      "lockedVerbatim": {
+        "source": "John Gottman, The Seven Principles for Making Marriage Work; Marshall Rosenberg, Nonviolent Communication"
+      }
+    },
+    {
+      "id": "art-systems-over-willpower",
+      "pillar": "personalGrowth",
+      "motif": "steps",
+      "readMinutes": 3,
+      "isFeatured": false,
+      "brief": {
+        "teachingGoal": "Explain why environment design and low-friction defaults outperform bursts of motivation and willpower for durable personal growth.",
+        "keyFacts": [
+          "Willpower fluctuates heavily with sleep, stress, and decision fatigue; environmental cues stay steady.",
+          "Habit research (Wendy Wood) shows roughly 40%+ of daily actions are cue-driven routines rather than fresh deliberate decisions.",
+          "Lowering start friction under 20 seconds makes good routines survive tired weekdays.",
+          "Adding tiny friction (moving an app off the home screen, charging a phone across the room) breaks automatic draining loops without relying on heroic discipline.",
+          "Returning calmly after a missed day matters far more than perfection or unbroken streaks."
+        ]
+      },
+      "canonical": {
+        "title": "Systems outlast bursts of willpower",
+        "deck": "Why lasting personal growth happens through environment and small rhythms rather than intensity.",
+        "coreConcept": "Willpower is a short-term battery, not a reliable architecture. People who look effortlessly disciplined usually rely less on heroic self-control and more on environments that make the right action obvious and distractions slightly inconvenient.",
+        "paragraphs": [
+          "We tend to overestimate what a single burst of motivation will accomplish and underestimate what a modest, repeatable rhythm builds over six months.",
+          "When a goal keeps stalling, resist the urge to lecture yourself. Audit the environment instead: what makes the desired habit take more than twenty seconds to begin?"
+        ],
+        "stepsTitle": "Three practical system upgrades",
+        "steps": [
+          "Make the cue visible: leave the book on the pillow, the notebook open on the desk.",
+          "Add one tiny layer of friction to draining loops (log out, move the app off the first screen).",
+          "Treat an off day as ordinary weather, not a verdict—simply resume at the next cue."
+        ],
+        "remember": "Design for your tired Tuesday self, not your inspired Sunday self."
+      },
+      "essentials": {
+        "summary": "Willpower fluctuates daily, while environment cues stay steady. Lowering friction for good habits and adding gentle friction to distractions builds durable change.",
+        "bullets": [
+          "Reduce start friction to under 20 seconds for habits you want.",
+          "Add one small layer of friction to habits you want less of.",
+          "Returning calmly after a missed day matters far more than an unbroken streak."
+        ],
+        "remember": "Change your defaults before demanding more willpower."
+      },
+      "example": {
+        "scenario": "You want to read ten pages before bed instead of scrolling for 45 minutes.",
+        "breakdown": "Instead of promising yourself more discipline at 10:30 PM, plug your charger across the room and place your open book directly on the nightstand. You win the choice at 8 PM before exhaustion sets in."
+      },
+      "lockedVerbatim": {
+        "source": "Wendy Wood, Good Habits, Bad Habits; behavioral cue-response research"
+      }
+    },
+    {
+      "id": "art-formative-attention",
+      "pillar": "spiritualGrowth",
+      "motif": "dawn",
+      "readMinutes": 3,
+      "isFeatured": false,
+      "brief": {
+        "teachingGoal": "Explain how repeated habits of attention shape inner spiritual steadiness, and how brief daily anchors train presence without demanding long retreats.",
+        "keyFacts": [
+          "What a person repeatedly gives their attention to gradually forms their inner character and emotional climate.",
+          "Constant rapid alerts condition the mind toward urgency and fragmentation.",
+          "Short, repeatable 1–3 minute pockets of undivided attention attached to daily transitions rebuild stillness.",
+          "Noticing that the mind has wandered and returning calmly is the practice itself—not a failure."
+        ],
+        "faithContext": "In Christian spiritual formation (such as Brother Lawrence's Practice of the Presence of God), prayer includes bringing honest, unhurried attention to God during ordinary work and rest—not waiting for intense feelings or perfect silence."
+      },
+      "canonical": {
+        "title": "Attention is the raw material of spiritual life",
+        "deck": "Why a scattered mind struggles to feel grounded—and how steady practices train presence.",
+        "coreConcept": "What you repeatedly give your attention to quietly forms who you become. Constant alerts reward speed and urgency, while inner depth grows in unhurried presence—noticing what is right in front of you without rushing past it.",
+        "paragraphs": [
+          "Even three unhurried minutes without input begin retraining a fragmented mind. You do not need a silent retreat to build inner steadiness; small, repeated pauses between ordinary tasks reshape the day.",
+          "Spiritual growth rarely arrives as constant emotional highs. More often it looks like patience with uncertainty, steady gratitude, and a quieter ego."
+        ],
+        "stepsTitle": "How to practice steady attention today",
+        "steps": [
+          "Keep the first three minutes after waking screen-free.",
+          "Anchor attention to one ordinary daily transition (a doorway, boiling kettle, parked car) as a brief pause.",
+          "When your mind wanders, treat noticing the drift and returning gently as the practice itself."
+        ],
+        "remember": "Small, unhurried pauses shape your inner life more than rare big moments."
+      },
+      "faithCanonical": {
+        "title": "Unfragmented attention as a quiet form of devotion",
+        "deck": "Why slowing our scattered attention opens room to notice God in ordinary hours.",
+        "coreConcept": "Across Christian history, prayer was never only words spoken upward—it was learning to bring an undivided, honest attention into God’s presence in the middle of ordinary work and rest.",
+        "paragraphs": [
+          "Brother Lawrence called this “practicing the presence of God”—turning routine moments like washing dishes or walking into quiet awareness rather than waiting for ideal silence.",
+          "Spiritual maturity is less about manufacturing intense feelings and more about returning gently to God when your mind wanders, without shame."
+        ],
+        "stepsTitle": "Three small anchors for a busy week",
+        "steps": [
+          "Keep the first three minutes of the morning screen-free before checking messages.",
+          "Use one ordinary transition (kettle, parked car, evening lamp) to pause and acknowledge God’s nearness.",
+          "When distraction pulls your thoughts away, return calmly—noticing the drift is part of the practice."
+        ],
+        "remember": "Small, honest pauses in ordinary hours form deeper faith than rare bursts of intensity."
+      },
+      "essentials": {
+        "summary": "Spiritual depth grows from repeated habits of undivided attention rather than constant emotional intensity.",
+        "bullets": [
+          "Attention is formative: hurried inputs create a hurried inner life.",
+          "Attach 1–3 minute pauses to existing daily transitions instead of waiting for ideal schedules.",
+          "Noticing distraction and returning calmly is the core skill, not a setback."
+        ],
+        "remember": "What holds your attention steadily shapes who you become."
+      },
+      "example": {
+        "scenario": "Your day is packed back-to-back and you feel scattered and dry before walking in the front door.",
+        "breakdown": "Instead of waiting for a quiet weekend, take 90 seconds in the parked car—phone face-down, shoulders dropped, one unhurried breath—to transition from rushing to being genuinely present with the people inside."
+      },
+      "lockedVerbatim": {
+        "verse": {
+          "text": "Be still and know that I am God",
+          "attribution": "Psalm 46:10 · BSB",
+          "isScripture": true,
+          "kjv": "Be still, and know that I am God"
+        },
+        "quote": {
+          "text": "“Attention, taken to its highest degree, is the same thing as prayer.”",
+          "attribution": "Simone Weil, Gravity and Grace",
+          "isScripture": false,
+          "faithOnly": true
+        },
+        "source": "Simone Weil on attention",
+        "faithSource": "Brother Lawrence, The Practice of the Presence of God; Simone Weil"
+      }
+    }
+  ]
+}

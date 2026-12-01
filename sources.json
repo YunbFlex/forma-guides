@@ -1,0 +1,346 @@
+{
+ "perPillar": 2,
+ "minimumItems": 6,
+ "reuseAfterDays": 28,
+ "pillars": {
+  "mentalHealth": [
+   {
+    "medlineplus": "Stress"
+   },
+   {
+    "pmcid": "12352305",
+    "openings": [
+     "Experiencing nature offers",
+     "Improvements were reported across",
+     "The meta-analytic results indicate",
+     "Although some publication bias",
+     "These findings highlight"
+    ]
+   },
+   {
+    "medlineplus": "Healthy Sleep"
+   },
+   {
+    "pmcid": "10823662",
+    "title": "The impact of gardening on well-being",
+    "teaser": 1,
+    "openings": [
+     "Gardening and horticultural therapy",
+     "The reviewed studies reported",
+     "Evidence from observational",
+     "The high degree of heterogeneity"
+    ]
+   },
+   {
+    "medlineplus": "How to Improve Mental Health"
+   },
+   {
+    "pmcid": "11294936",
+    "title": "Nature and the way we steady our emotions",
+    "openings": [
+     "Exposure to natural environments",
+     "These observations are supported",
+     "However, the relationship between exposure",
+     "Emotional regulation can be deliberate",
+     "Alternatively, it may be automatic"
+    ]
+   },
+   {
+    "medlineplus": "Bereavement"
+   },
+   {
+    "pmcid": "7947335",
+    "title": "Can mindfulness help to ease loneliness?",
+    "openings": [
+     "Mindfulness-based intervention (MBI) has been",
+     "Mindfulness intervention with an average",
+     "However, this evidence had"
+    ]
+   },
+   {
+    "pmcid": "8953618",
+    "title": "Walking in nature",
+    "openings": [
+     "Scientific research has widely",
+     "Nature walk have been proposed",
+     "Depression and anxiety symptoms",
+     "The meta-analysis show"
+    ]
+   }
+  ],
+  "relationships": [
+   {
+    "pmcid": "9902704",
+    "openings": [
+     "In particular, the results showed",
+     "In addition, number of friends",
+     "Efforts to maintain the friendship"
+    ]
+   },
+   {
+    "medlineplus": "Caregivers"
+   },
+   {
+    "pmcid": "12537975",
+    "openings": [
+     "Compassion has been shown",
+     "While the link between",
+     "The results showed moderate",
+     "However, the absence of consistent"
+    ]
+   },
+   {
+    "pmcid": "10159229",
+    "title": "What volunteering does for volunteers",
+    "openings": [
+     "Volunteering provides unique",
+     "Benefits were found in all three",
+     "Older age, reflection",
+     "Although overlap between reviews"
+    ]
+   },
+   {
+    "medlineplus": "Family Issues"
+   },
+   {
+    "pmcid": "6702121",
+    "title": "What helps long marriages last",
+    "teaser": 2,
+    "openings": [
+     "Notable extracted factors",
+     "These findings show that some",
+     "The identified components"
+    ]
+   },
+   {
+    "pmcid": "7536505",
+    "title": "Humor that lifts, humor that wears away",
+    "openings": [
+     "Meta-analysis results indicate",
+     "Culture and age do not",
+     "The present article supplements"
+    ]
+   },
+   {
+    "pmcid": "9272860",
+    "title": "Pets, loneliness and company",
+    "openings": [
+     "Among adult samples",
+     "Furthermore, most of the studies",
+     "All in all, only a part"
+    ]
+   },
+   {
+    "pmcid": "11608784",
+    "title": "Being supported, and supporting others",
+    "teaser": 3,
+    "openings": [
+     "Numerous studies have examined",
+     "However, different studies",
+     "The main effects test",
+     "In summary, social support"
+    ]
+   },
+   {
+    "pmcid": "13649978",
+    "title": "Does reading fiction build empathy?",
+    "teaser": 1,
+    "openings": [
+     "It has been argued over",
+     "Taken together, the findings suggest",
+     "These gains are most visible"
+    ]
+   }
+  ],
+  "personalGrowth": [
+   {
+    "pmcid": "11641623",
+    "title": "How long it takes to form a habit",
+    "teaser": 2,
+    "openings": [
+     "Healthy lifestyles depend",
+     "Frequency, timing, type",
+     "Emerging evidence on health-related",
+     "A limitation of this",
+     "Despite this, improvements"
+    ]
+   },
+   {
+    "medlineplus": "Exercise and Physical Fitness"
+   },
+   {
+    "pmcid": "7799745",
+    "openings": [
+     "Results show that time",
+     "Time management also shows",
+     "We also note that time",
+     "This challenges the common"
+    ]
+   },
+   {
+    "medlineplus": "Benefits of Exercise"
+   },
+   {
+    "pmcid": "13170883",
+    "title": "Walking and creative thinking",
+    "teaser": 2,
+    "openings": [
+     "Walking is associated",
+     "Current evidence suggests",
+     "Results suggest that walking"
+    ]
+   },
+   {
+    "pmcid": "10442577",
+    "title": "Mindfulness and motivation",
+    "openings": [
+     "Mindfulness reflects attention",
+     "We found consistent support",
+     "However, there was still"
+    ]
+   },
+   {
+    "medlineplus": "Healthy Living"
+   },
+   {
+    "pmcid": "12277260",
+    "title": "Grit, resilience and staying active",
+    "teaser": 2,
+    "openings": [
+     "At present only about",
+     "Most of the studies found",
+     "Cumulatively, the findings suggest",
+     "Given that most studies"
+    ]
+   }
+  ],
+  "spiritualGrowth": [
+   {
+    "pmcid": "10393216",
+    "title": "What practicing gratitude does",
+    "teaser": 2,
+    "openings": [
+     "Over time, a logical",
+     "This study aimed to evaluate",
+     "The results demonstrate that acts"
+    ]
+   },
+   {
+    "pmcid": "12968602",
+    "title": "Savoring what is good",
+    "openings": [
+     "Savoring, a positive",
+     "Savoring interventions demonstrate",
+     "The findings underscore savoring"
+    ]
+   },
+   {
+    "pmcid": "9963575",
+    "title": "Health, hope and harmony",
+    "teaser": 1,
+    "openings": [
+     "Myriad determinants of happiness",
+     "The predominant happiness",
+     "By examining studies on"
+    ]
+   },
+   {
+    "pmcid": "12134000",
+    "title": "Faith and steadying our emotions",
+    "faithOnly": true,
+    "teaser": 2,
+    "openings": [
+     "The association between religion",
+     "Overall, the findings revealed",
+     "Furthermore, most studies highlighted"
+    ]
+   },
+   {
+    "pmcid": "5799363",
+    "title": "Does meditation make us kinder?",
+    "teaser": 3,
+    "openings": [
+     "Many individuals believe",
+     "Five types of social",
+     "Although we found a moderate",
+     "Meditation interventions had",
+     "Contrary to popular"
+    ]
+   },
+   {
+    "pmcid": "13474257",
+    "title": "Humility and trust",
+    "openings": [
+     "Findings reveal that humility",
+     "Further, the relationship between",
+     "Some research suggests that trust",
+     "This is the first review"
+    ]
+   },
+   {
+    "pmcid": "13388062",
+    "title": "From happiness to meaning",
+    "teaser": 1,
+    "openings": [
+     "Hedonic well-being",
+     "Gratitude, hope, character",
+     "Findings reveal robust"
+    ]
+   },
+   {
+    "pmcid": "8365182",
+    "title": "Yoga and the search for meaning",
+    "teaser": 1,
+    "openings": [
+     "Both yoga practice",
+     "According to the quantitative",
+     "This association concerns",
+     "At least in Western"
+    ]
+   },
+   {
+    "pmcid": "8529786",
+    "title": "Faith and quality of life",
+    "faithOnly": true,
+    "teaser": 2,
+    "openings": [
+     "Health-related quality of life",
+     "Nine studies report",
+     "Higher S/R levels"
+    ]
+   }
+  ]
+ },
+ "watch": [
+  "gratitude",
+  "meaning in life",
+  "meditation",
+  "awe",
+  "purpose in life",
+  "spirituality",
+  "prayer",
+  "hope",
+  "humility",
+  "forgiveness",
+  "kindness",
+  "empathy",
+  "compassion",
+  "friendship",
+  "loneliness",
+  "social connection",
+  "volunteering",
+  "marital",
+  "habit",
+  "time management",
+  "self-compassion",
+  "mindfulness",
+  "emotion regulation",
+  "nature",
+  "savoring",
+  "happiness",
+  "optimism"
+ ],
+ "declined": [
+  "10740880"
+ ]
+}
