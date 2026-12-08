@@ -1,8 +1,8 @@
 {
  "schemaVersion": 1,
- "editionNumber": 2,
- "label": "Edition 2 · Dec 1",
- "publishedAt": "2026-12-01T00:00:00Z",
+ "editionNumber": 3,
+ "label": "Edition 3 · Dec 8",
+ "publishedAt": "2026-12-08T00:00:00Z",
  "pocketCards": [
   {
    "id": "pc-90s",
@@ -330,198 +330,206 @@
  ],
  "items": [
   {
-   "id": "src-mlp-how-to-improve-mental-health",
+   "id": "src-mlp-bereavement",
    "pillar": "mentalHealth",
    "motif": "horizon",
-   "title": "How to Improve Mental Health",
-   "teaser": "Mental health includes our emotional, psychological, and social well-being.",
+   "title": "Bereavement",
+   "teaser": "Bereavement is the period of grief and mourning after a death.",
    "readMinutes": 2,
    "facts": [
-    "Mental health includes our emotional, psychological, and social well-being.",
-    "It affects how we think, feel, and act as we cope with life.",
-    "It also helps determine how we handle stress, relate to others, and make choices.",
-    "Mental health is important at every stage of life, from childhood and the teen years through adulthood and older age."
+    "Bereavement is the period of grief and mourning after a death.",
+    "When you grieve, it's part of the normal process of reacting to a loss.",
+    "You may experience grief as a mental, physical, social or emotional reaction.",
+    "Mental reactions can include anger, guilt, anxiety, sadness and despair.",
+    "Physical reactions can include sleeping problems, changes in appetite, physical problems or illness.",
+    "How long bereavement lasts can depend on how close you were to the person who died, if the person's death was expected and other factors.",
+    "Friends, family and faith may be sources of support.",
+    "Grief counseling or grief therapy is also helpful to some people."
    ],
    "source": {
     "kind": "healthTopic",
-    "title": "How to Improve Mental Health",
+    "title": "Bereavement",
     "publisher": "MedlinePlus, National Library of Medicine",
-    "url": "https://medlineplus.gov/howtoimprovementalhealth.html",
+    "url": "https://medlineplus.gov/bereavement.html",
     "license": "Public domain",
     "credit": "Courtesy of MedlinePlus from the National Library of Medicine"
    },
-   "publishedAt": "2026-12-01T00:00:00Z"
+   "publishedAt": "2026-12-08T00:00:00Z"
   },
   {
-   "id": "src-pmc-11294936",
+   "id": "src-pmc-7947335",
    "pillar": "mentalHealth",
    "motif": "horizon",
-   "title": "Nature and the way we steady our emotions",
-   "teaser": "Exposure to natural environments, such as parks, forests, and green areas, is often linked to a decrease in stress, anxiety and depression, while contributing to improved emotional wellbeing.",
+   "title": "Can mindfulness help to ease loneliness?",
+   "teaser": "Mindfulness-based intervention (MBI) has been proposed to alleviate loneliness and improve social connectedness.",
    "readMinutes": 2,
    "facts": [
-    "Exposure to natural environments, such as parks, forests, and green areas, is often linked to a decrease in stress, anxiety and depression, while contributing to improved emotional wellbeing.",
-    "These observations are supported by well-established theories, such as the Stress Reduction Theory and Attention Restoration Theory, which highlight the psychological benefits of interacting with nature.",
-    "However, the relationship between exposure to nature and emotions, and in particular, with emotional regulation, is an evolving aspect of research with no clear conclusions.",
-    "Emotional regulation can be deliberate in nature, where individuals voluntarily participate in modifying various aspects of their emotions, such as their type, intensity, quality or duration.",
-    "Alternatively, it may be automatic, originating from sensory perception and acting without full awareness, but significantly influencing emotional experiences."
+    "Mindfulness-based intervention (MBI) has been proposed to alleviate loneliness and improve social connectedness.",
+    "Mindfulness intervention with an average length of 8-week duration significantly improved the population's loneliness level with no mental health issue.",
+    "However, this evidence had a low GRADE level."
    ],
    "source": {
     "kind": "research",
-    "title": "Benefits for emotional regulation of contact with nature: a systematic review",
+    "title": "Can Mindfulness Help to Alleviate Loneliness? A Systematic Review and Meta-Analysis",
     "publisher": "Frontiers in Psychology",
-    "authors": "Ríos-Rodríguez et al.",
+    "authors": "Teoh et al.",
+    "year": 2021,
+    "url": "https://doi.org/10.3389/fpsyg.2021.633319",
+    "license": "CC BY 4.0",
+    "licenseURL": "https://creativecommons.org/licenses/by/4.0/"
+   },
+   "publishedAt": "2026-12-08T00:00:00Z"
+  },
+  {
+   "id": "src-pmc-7536505",
+   "pillar": "relationships",
+   "motif": "arcs",
+   "title": "Humor that lifts, humor that wears away",
+   "teaser": "Meta-analysis results indicate that affiliative and self-enhancing humor enhances SWB, whereas aggressive and self-defeating humor damages SWB.",
+   "readMinutes": 2,
+   "facts": [
+    "Meta-analysis results indicate that affiliative and self-enhancing humor enhances SWB, whereas aggressive and self-defeating humor damages SWB.",
+    "Culture and age do not moderate the relation between humor styles and SWB.",
+    "The present article supplements and extends Schneider et al.'s review by surveying a broader concept, subjective well-being (SWB), and investigating the moderating effects of culture and age."
+   ],
+   "source": {
+    "kind": "research",
+    "title": "Does the Relation Between Humor Styles and Subjective Well-Being Vary Across Culture and Age? A Meta-Analysis",
+    "publisher": "Frontiers in Psychology",
+    "authors": "Jiang et al.",
+    "year": 2020,
+    "url": "https://doi.org/10.3389/fpsyg.2020.02213",
+    "license": "CC BY 4.0",
+    "licenseURL": "https://creativecommons.org/licenses/by/4.0/"
+   },
+   "publishedAt": "2026-12-08T00:00:00Z"
+  },
+  {
+   "id": "src-pmc-9272860",
+   "pillar": "relationships",
+   "motif": "arcs",
+   "title": "Pets, loneliness and company",
+   "teaser": "Among adult samples, the studies examining the relationship between pet ownership and social isolation found that owning a pet was associated with lower levels of social isolation.",
+   "readMinutes": 2,
+   "facts": [
+    "Among adult samples, the studies examining the relationship between pet ownership and social isolation found that owning a pet was associated with lower levels of social isolation.",
+    "Furthermore, most of the studies did not reveal any differences between dogs, cats, and other kinds of pets regarding their relationship to loneliness and social isolation.",
+    "All in all, only a part of the studies detected a significant association between pet ownership, loneliness and social isolation."
+   ],
+   "source": {
+    "kind": "research",
+    "title": "Pet ownership, loneliness, and social isolation: a systematic review",
+    "publisher": "Social Psychiatry and Psychiatric Epidemiology",
+    "authors": "Kretzler et al.",
+    "year": 2022,
+    "url": "https://doi.org/10.1007/s00127-022-02332-9",
+    "license": "CC BY 4.0",
+    "licenseURL": "https://creativecommons.org/licenses/by/4.0/"
+   },
+   "publishedAt": "2026-12-08T00:00:00Z"
+  },
+  {
+   "id": "src-pmc-11641623",
+   "pillar": "personalGrowth",
+   "motif": "steps",
+   "title": "How long it takes to form a habit",
+   "teaser": "Emerging evidence on health-related habit formation indicates that while habits can start forming within about two months, the time required varies significantly across individuals.",
+   "readMinutes": 2,
+   "facts": [
+    "Healthy lifestyles depend on forming crucial habits through the process of habit formation, emphasising the need to establish positive habits and break negative ones for lasting behaviour changes.",
+    "Frequency, timing, type of habit, individual choice, affective judgements, behavioural regulation and preparatory habits significantly influence habit strength, with morning practices and self-selected habits generally exhibiting greater strength.",
+    "Emerging evidence on health-related habit formation indicates that while habits can start forming within about two months, the time required varies significantly across individuals.",
+    "A limitation of this meta-analysis is the relatively small number of studies included, with flossing and diet having the most evidence among the behaviours examined.",
+    "Despite this, improvements in habit strength post-intervention are evident across various behaviours, suggesting that targeted interventions can be effective."
+   ],
+   "source": {
+    "kind": "research",
+    "title": "Time to Form a Habit: A Systematic Review and Meta-Analysis of Health Behaviour Habit Formation and Its Determinants",
+    "publisher": "Healthcare",
+    "authors": "Singh et al.",
     "year": 2024,
-    "url": "https://doi.org/10.3389/fpsyg.2024.1402885",
+    "url": "https://doi.org/10.3390/healthcare12232488",
     "license": "CC BY 4.0",
     "licenseURL": "https://creativecommons.org/licenses/by/4.0/"
    },
-   "publishedAt": "2026-12-01T00:00:00Z"
+   "publishedAt": "2026-12-08T00:00:00Z"
   },
   {
-   "id": "src-mlp-family-issues",
-   "pillar": "relationships",
-   "motif": "arcs",
-   "title": "Family Issues",
-   "teaser": "Some children live in foster families, adoptive families, or in stepfamilies.",
+   "id": "src-mlp-exercise-and-physical-fitness",
+   "pillar": "personalGrowth",
+   "motif": "steps",
+   "title": "Exercise and Physical Fitness",
+   "teaser": "Exercise is anything that gets your body moving.",
    "readMinutes": 2,
    "facts": [
-    "Some children live in foster families, adoptive families, or in stepfamilies.",
-    "Families are much more than groups of people who share the same genes or the same address.",
-    "Listening to each other and working to resolve conflicts are important in strengthening the family."
+    "Exercise is anything that gets your body moving.",
+    "Regular exercise is one of the best things you can do for your health.",
+    "It has many benefits, including improving your overall health and fitness, and reducing your risk for many chronic (long-term) diseases.",
+    "Every physical fitness routine is built on a few simple ideas.",
+    "Make exercise a habit, as your body adapts to the type of activity you do most often.",
+    "Build up your activity level slowly to help you continue to get stronger, faster, or more flexible without pushing too hard all at once.",
+    "Challenge yourself by lifting slightly heavier weights, adding a few more minutes to your walk, or increasing your pace.",
+    "Mix up your workouts to keep things interesting and help prevent injuries or burnout.",
+    "Show up regularly, even for short sessions, to help you continue to make progress."
    ],
    "source": {
     "kind": "healthTopic",
-    "title": "Family Issues",
+    "title": "Exercise and Physical Fitness",
     "publisher": "MedlinePlus, National Library of Medicine",
-    "url": "https://medlineplus.gov/familyissues.html",
+    "url": "https://medlineplus.gov/exerciseandphysicalfitness.html",
     "license": "Public domain",
     "credit": "Courtesy of MedlinePlus from the National Library of Medicine"
    },
-   "publishedAt": "2026-12-01T00:00:00Z"
+   "publishedAt": "2026-12-08T00:00:00Z"
   },
   {
-   "id": "src-pmc-6702121",
-   "pillar": "relationships",
-   "motif": "arcs",
-   "title": "What helps long marriages last",
-   "teaser": "The identified components of marital stability are structures that enhance a couple’s identity and sense of togetherness.",
-   "readMinutes": 2,
-   "facts": [
-    "Notable extracted factors included spirituality and religion, commitment, sexual relationship, communication, children, love and attachment, intimacy, and conflict resolution approach.",
-    "These findings show that some aspects of relationships, such as commitment, act to preserve the pillars of marriage in critical situations, while other aspects, such as intimacy, help to construct marital identity and satisfaction.",
-    "The identified components of marital stability are structures that enhance a couple’s identity and sense of togetherness."
-   ],
-   "source": {
-    "kind": "research",
-    "title": "Protective factors of marital stability in long-term marriage globally: a systematic review",
-    "publisher": "Epidemiology and Health",
-    "authors": "Karimi et al.",
-    "year": 2019,
-    "url": "https://doi.org/10.4178/epih.e2019023",
-    "license": "CC BY 4.0",
-    "licenseURL": "https://creativecommons.org/licenses/by/4.0/"
-   },
-   "publishedAt": "2026-12-01T00:00:00Z"
-  },
-  {
-   "id": "src-mlp-healthy-living",
-   "pillar": "personalGrowth",
-   "motif": "steps",
-   "title": "Healthy Living",
-   "teaser": "Healthy living means taking care of your body and mind by making choices that support your overall wellbeing.",
-   "readMinutes": 2,
-   "facts": [
-    "Healthy living means taking care of your body and mind by making choices that support your overall wellbeing.",
-    "Creating new healthy habits takes time, but small, steady changes are easier to maintain and can become part of your everyday routine.",
-    "Start with a few steps to build a foundation for a healthier lifestyle.",
-    "Over time, small steps can add up to big health benefits."
-   ],
-   "source": {
-    "kind": "healthTopic",
-    "title": "Healthy Living",
-    "publisher": "MedlinePlus, National Library of Medicine",
-    "url": "https://medlineplus.gov/healthyliving.html",
-    "license": "Public domain",
-    "credit": "Courtesy of MedlinePlus from the National Library of Medicine"
-   },
-   "publishedAt": "2026-12-01T00:00:00Z"
-  },
-  {
-   "id": "src-pmc-12277260",
-   "pillar": "personalGrowth",
-   "motif": "steps",
-   "title": "Grit, resilience and staying active",
-   "teaser": "Cumulatively, the findings suggest that personality traits of grit and resilience play a significant role in supporting PA engagement, with individuals exhibiting higher levels being more likely to participate in regular PA and achieve better performance outcomes.",
-   "readMinutes": 2,
-   "facts": [
-    "At present only about half of Americans meet the recommended physical activity (PA) guidelines.",
-    "Most of the studies found positive relationships between grit, resilience, and PA outcomes, such as adherence, intensity, and performance in competitive settings.",
-    "Cumulatively, the findings suggest that personality traits of grit and resilience play a significant role in supporting PA engagement, with individuals exhibiting higher levels being more likely to participate in regular PA and achieve better performance outcomes.",
-    "Given that most studies employed cross-sectional designs, future research is needed to elucidate whether a causal relationship exists between grit, resilience, and PA."
-   ],
-   "source": {
-    "kind": "research",
-    "title": "The relationship between grit, resilience and physical activity: a systematic review",
-    "publisher": "Frontiers in Sports and Active Living",
-    "authors": "Martin et al.",
-    "year": 2025,
-    "url": "https://doi.org/10.3389/fspor.2025.1563382",
-    "license": "CC BY 4.0",
-    "licenseURL": "https://creativecommons.org/licenses/by/4.0/"
-   },
-   "publishedAt": "2026-12-01T00:00:00Z"
-  },
-  {
-   "id": "src-pmc-5799363",
+   "id": "src-pmc-13388062",
    "pillar": "spiritualGrowth",
    "motif": "dawn",
-   "title": "Does meditation make us kinder?",
-   "teaser": "Meditation interventions had an effect on compassion and empathy, but not on aggression, connectedness or prejudice.",
+   "title": "From happiness to meaning",
+   "teaser": "Gratitude, hope, character strengths, and resilience showed consistently positive effects across diverse populations.",
    "readMinutes": 2,
    "facts": [
-    "Many individuals believe that meditation has the capacity to not only alleviate mental-illness but to improve prosociality.",
-    "Five types of social behaviours were identified: compassion, empathy, aggression, connectedness and prejudice.",
-    "Although we found a moderate increase in prosociality following meditation, further analysis indicated that this effect was qualified by two factors: type of prosociality and methodological quality.",
-    "Meditation interventions had an effect on compassion and empathy, but not on aggression, connectedness or prejudice.",
-    "Contrary to popular beliefs that meditation will lead to prosocial changes, the results of this meta-analysis showed that the effects of meditation on prosociality were qualified by the type of prosociality and methodological quality of the study."
+    "Hedonic well-being (happiness, positive affect, life satisfaction) and eudaimonic well-being (meaning, purpose, engagement) demonstrated the strongest and most replicated evidence.",
+    "Gratitude, hope, character strengths, and resilience showed consistently positive effects across diverse populations.",
+    "Findings reveal robust but construct-specific evidence bases."
    ],
    "source": {
     "kind": "research",
-    "title": "The limited prosocial effects of meditation: A systematic review and meta-analysis",
-    "publisher": "Scientific Reports",
-    "authors": "Kreplin et al.",
-    "year": 2018,
-    "url": "https://doi.org/10.1038/s41598-018-20299-z",
-    "license": "CC BY 4.0",
-    "licenseURL": "https://creativecommons.org/licenses/by/4.0/"
-   },
-   "publishedAt": "2026-12-01T00:00:00Z"
-  },
-  {
-   "id": "src-pmc-13474257",
-   "pillar": "spiritualGrowth",
-   "motif": "dawn",
-   "title": "Humility and trust",
-   "teaser": "Findings reveal that humility, while defined differently by those in different disciplines, engenders trust, but the relationship is complicated.",
-   "readMinutes": 2,
-   "facts": [
-    "Findings reveal that humility, while defined differently by those in different disciplines, engenders trust, but the relationship is complicated.",
-    "Further, the relationship between humility and trust may not be one way.",
-    "Some research suggests that trust can influence humility.",
-    "This is the first review to systematically integrate the literature exploring the relationship between the two increasingly important topics of humility and trust."
-   ],
-   "source": {
-    "kind": "research",
-    "title": "The relationship between trust and humility: a systematic review",
+    "title": "From happiness to meaning: a systematic review of quantitative research on core constructs in positive psychology",
     "publisher": "Frontiers in Psychology",
-    "authors": "Swain et al.",
+    "authors": "Akhter et al.",
     "year": 2026,
-    "url": "https://doi.org/10.3389/fpsyg.2026.1812466",
+    "url": "https://doi.org/10.3389/fpsyg.2026.1813612",
     "license": "CC BY 4.0",
     "licenseURL": "https://creativecommons.org/licenses/by/4.0/"
    },
-   "publishedAt": "2026-12-01T00:00:00Z"
+   "publishedAt": "2026-12-08T00:00:00Z"
+  },
+  {
+   "id": "src-pmc-8365182",
+   "pillar": "spiritualGrowth",
+   "motif": "dawn",
+   "title": "Yoga and the search for meaning",
+   "teaser": "According to the quantitative and qualitative studies reviewed, yoga practice seems to be positively associated with spirituality.",
+   "readMinutes": 2,
+   "facts": [
+    "Both yoga practice and spirituality are associated with beneficial mental health outcomes.",
+    "According to the quantitative and qualitative studies reviewed, yoga practice seems to be positively associated with spirituality.",
+    "This association concerns various aspects of spirituality, such as spiritual aspirations, a search for insight/wisdom, an integrative worldview, a sense of meaning and peace, faith, hope, compassion, and happiness within.",
+    "At least in Western societies, however, physical intentions are more prevalent than spiritual ones."
+   ],
+   "source": {
+    "kind": "research",
+    "title": "The Relationship Between Yoga and Spirituality: A Systematic Review of Empirical Research",
+    "publisher": "Frontiers in Psychology",
+    "authors": "Csala et al.",
+    "year": 2021,
+    "url": "https://doi.org/10.3389/fpsyg.2021.695939",
+    "license": "CC BY 4.0",
+    "licenseURL": "https://creativecommons.org/licenses/by/4.0/"
+   },
+   "publishedAt": "2026-12-08T00:00:00Z"
   }
  ]
 }
